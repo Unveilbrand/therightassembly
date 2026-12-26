@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf6ec;
+  --foreground: #17171c;
+  --color-gold: #f3ad35;
+  --color-purple: #493BAD;
+  --color-lime: #00D6C9;
+  --color-ink: #17171c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-gold: var(--color-gold);
+  --color-brand-purple: var(--color-purple);
+  --color-brand-lime: var(--color-lime);
+  --color-brand-teal: #00d6c9;
+  --color-ink: var(--color-ink);
+  --font-sans: var(--font-poppins);
+  --font-display: var(--font-montserrat);
+  --animate-marquee: marquee 32s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: clip;
+}
